@@ -1,79 +1,29 @@
 # Hey, I'm Samim
 
-Recent CS grad and full-stack developer with a passion for building things that actually work, across the web, mobile, and beyond. I'm actively looking for my first role as a developer and bringing a diverse project portfolio to the table.
+I'm a software developer in Houston and a computer science graduate of Southern New Hampshire University. I build web and mobile apps. Lately I've been working on tools that run entirely in your browser, from a Houston bus planner to a two-track audio editor.
 
+[Portfolio](https://samimdawood.dev/) · [Résumé (PDF)](https://samimdawood.dev/assets/Fnu-Samim-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/samim-fnu/)
 
-## About Me
+## Try my work
 
-- CS graduate from **Southern New Hampshire University**
-- Open to **Full Stack, Frontend, Backend, and Mobile** roles
-- Currently sharpening my skills in **Angular, React, and cloud deployment**
-- Looking to collaborate on projects that solve real problems
-- Based in Houston, TX
+| Project | What to try | Source |
+| --- | --- | --- |
+| [Transfer](https://samimdawood.dev/assets/transfer/#from=74&to=7884&date=2026-12-28&mode=leave&leave=14%3A00&delay=2&buffer=2&trip=12051046-25) | Change a bus delay from two minutes to three and see what happens to the connection at Mission Bend. | [JavaScript · Python · GTFS](https://github.com/SamimDW/transfer) |
+| [Second Take](https://samimdawood.dev/assets/second-take/) | Listen to a missing word, then hear the same sentence repaired from a backup mic. | [Web Audio · Rust · WebAssembly](https://github.com/SamimDW/second-take) |
+| [Texture Lab](https://samimdawood.dev/assets/texture-lab/) | Compare the original camera model with a version that uses 83.6% less GPU texture memory. | [Rust · Vulkan · WebAssembly](https://github.com/SamimDW/texture-lab) |
 
+I'm also building [Dari Civics](https://samimdawood.dev/projects/dari-civics/), a React Native app for people studying for the U.S. citizenship test. Learners can look up an English word in Dari without leaving the question.
 
-## Tech Stack
+## More projects
 
-**Frontend**:<br>
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+- [Smart Inventory](https://github.com/SamimDW/Smart-Inventory) tracks stock and flags items that need reordering on Android.
+- [Travlr Getaways](https://github.com/SamimDW/CS465-Fullstack) connects a public trip catalog and an Angular dashboard to the same Express API.
+- [Treasure Maze](https://github.com/SamimDW/CS-370-Current-Emerging-Trends-in-CS) trains a deep Q-learning agent and checks its route from every open starting cell.
+- [Contact Service](https://github.com/SamimDW/CS-320_Software_Test_Automation_QA) covers Java validation and partial updates with 37 JUnit tests.
+- [Animal Shelter Dashboard](https://github.com/SamimDW/CS-340-Client-Server-Development) filters shelter records and plots locations on a map.
 
-**Backend**:<br>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+## Beyond the code
 
-**Mobile**:<br>
-![Android](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=androidstudio&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![React Native](https://img.shields.io/badge/-React%20native-000?&logo=React)
+I collect fragrances, hike when I get the chance, and critique films and TV shows with probably too much confidence. I'm also interested in robotics, especially high-tech prosthetics.
 
-**Database & Cloud**:<br>
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-**Tools**:<br>
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-
-
-## Featured Projects
-
-### [Travlr Getaways: MEAN Stack Travel App](https://github.com/SamimDW)
-Full-stack travel booking platform with a customer-facing site and a secure Angular admin SPA. Built with MongoDB, Express, Angular, and Node.js with JWT authentication and a RESTful API.
-`Angular` `Node.js` `MongoDB` `JWT` `REST API`
-
-### [Pirate AI Agent: Reinforcement Learning Maze Solver](https://github.com/SamimDW)
-An AI agent trained with deep Q-learning to navigate a maze environment. Uses reinforcement learning to discover the optimal path from any starting position.
-`Python` `Machine Learning` `Reinforcement Learning` `Neural Networks`
-
-### [Inventory Manager: Android Mobile App](https://github.com/SamimDW)
-Android inventory management app with Firebase authentication and real-time cloud data storage. Built for tracking and managing items on the go.
-`Android Studio` `Java` `Firebase` `Mobile`
-
-### [Animal Shelter Dashboard](https://github.com/SamimDW)
-Data dashboard for locating and filtering shelter animals, with SQL-powered search and an interactive map showing animal locations.
-`SQL` `Python` `Data Visualization` `Maps API`
-
-## Beyond the Code
-
-When I'm not building things I'm usually:
-
-- Hunting fragrances I love - yes, it's a real hobby and yes, the collection is getting out of hand
-- Proving that a high-tech prosthetic is absolutely a valid reason to get into robotics
-- Outdoors somewhere hiking, traveling, or just finding an excuse to not be at a desk
-- Critiquing films and TV shows with probably too much confidence
-
-
-## Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samim-fnu/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/SamimDW)
-[![Portfolio](https://img.shields.io/badge/Portfolio-e8ff5a?style=flat&logo=googlechrome&logoColor=black)](#)
-
-> *"The best error message is the one that never shows up."* — Thomas Fuchs
+I'm looking for my first full-time software development role. [Get in touch on LinkedIn](https://www.linkedin.com/in/samim-fnu/).
