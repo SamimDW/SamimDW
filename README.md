@@ -1,4 +1,4 @@
-[![Hey, I'm Samim. Software Engineer in Houston, Texas.](images/header.png)](https://samimdawood.dev/)
+[![Hey, I'm Samim. Software Engineer in Houston, Texas.](images/greeting.png)](https://samimdawood.dev/)
 
 <a href="https://samimdawood.dev/"><img alt="Portfolio" src="images/portfolio.png" height="29"></a>
 <a href="https://samimdawood.dev/assets/Fnu-Samim-Resume.pdf"><img alt="Résumé (PDF)" src="images/resume.png" height="29"></a>
